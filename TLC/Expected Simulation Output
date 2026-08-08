@@ -1,0 +1,9 @@
+Time=0    Highway=001 Side=100
+Time=10   Highway=010 Side=100
+Time=20   Highway=100 Side=001
+Time=30   Highway=100 Side=010
+Time=40   Highway=001 Side=100
+Time=50   Highway=010 Side=100
+Time=60   Highway=100 Side=001
+Time=70   Highway=100 Side=010
+
